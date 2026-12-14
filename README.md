@@ -268,7 +268,7 @@ A vertical platforming mode built around upward progression.
 
 ---
 
-## 🎃 Halloween Pumpkin CSS — V3 | Abóbora: O Reino das Sombras
+## 🎃 Halloween Pumpkin CSS — V3 | Pumpkin: The Realm of Shadows
 
 <div align="center">
 
@@ -281,7 +281,7 @@ A vertical platforming mode built around upward progression.
 
 </div>
 
-Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolved into **Abóbora: O Reino das Sombras (Pumpkin: The Kingdom of Shadows)**, a Vigu Studio browser-based action-platformer. Explore an atmospheric forest, navigate platforms, collect glowing items and face threats using attacks and flame abilities.
+Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolved into *Pumpkin: The Realm of Shadows**, a Vigu Studio browser-based action-platformer. Explore an atmospheric forest, navigate platforms, collect glowing items and face threats using attacks and flame abilities.
 
 **Highlights**
 - Halloween-inspired fantasy world with a pumpkin protagonist
