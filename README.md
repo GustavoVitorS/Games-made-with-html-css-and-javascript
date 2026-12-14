@@ -23,7 +23,7 @@ Each project has its own repository, visual identity and playable deployment. Th
 
 <br>
 
-**8 projects • Static deploys • Play directly in the browser**
+**10 projects • Static deploys • Play directly in the browser**
 
 </div>
 
@@ -39,8 +39,10 @@ Each project has its own repository, visual identity and playable deployment. Th
 | 🎱 **VIGU Sinuca Arena** | **V11** | [Open Repository](https://github.com/GustavoVitorS/vigu-sinuca-arena) | [Open Deploy](https://gustavovitors.github.io/vigu-sinuca-arena/) |
 | 🔎 **Caça-Palavras Brasil** | **V4** | [Open Repository](https://github.com/GustavoVitorS/Word-search-game) | [Open Deploy](https://gustavovitors.github.io/Word-search-game/) |
 | ⚔️ **Knights of the Renaissance — Serpent Whip** | **V5.3** | [Open Repository](https://github.com/GustavoVitorS/Knights-of-the-Renaissance-V1.2) | [Open Deploy](https://gustavovitors.github.io/Knights-of-the-Renaissance-V1.2/) |
-| 🐈 **Black Cat Flap** | **V4** | [Open Repository](https://github.com/GustavoVitorS/blackcat-flap-game) | [Open Deploy](https://gustavovitors.github.io/blackcat-flap-game/) |
-| 🟪 **Jogo de Pular / Jumping Game** | **V4** | [Open Repository](https://github.com/GustavoVitorS/Jumping-game) | [Open Deploy](https://gustavovitors.github.io/Jumping-game/) |
+| 🐈 **Black Cat Flap** | **V3** | [Open Repository](https://github.com/GustavoVitorS/blackcat-flap-game) | — |
+| 🟪 **Jogo de Pular / Jumping Game** | **V3.1** | [Open Repository](https://github.com/GustavoVitorS/Jumping-game) | [Open Deploy](https://gustavovitors.github.io/Jumping-game/) |
+| 🎃 **Halloween Pumpkin CSS** | **V3** | [Open Repository](https://github.com/GustavoVitorS/Halloween-pumpkin-CSS) | [Open Deploy](https://gustavovitors.github.io/halloween-pumpkin-CSS/) |
+| 🚘 **Grand Theft Alliance** | **Chapter I** | [Open Repository](https://github.com/GustavoVitorS/Grand-Theft-Alliance) | [Open Deploy](https://gustavovitors.github.io/Grand-Theft-Alliance/) |
 
 ---
 
@@ -190,7 +192,7 @@ A browser-based action-platformer with dark-fantasy environments, combat, platfo
 
 ---
 
-## 🐈 Black Cat Flap — V4
+## 🐈 Black Cat Flap — V3
 
 <div align="center">
 
@@ -228,7 +230,7 @@ An arcade game inspired by the flap-and-dodge formula, rebuilt around an origina
 
 </div>
 
-**Jogo de Pular V3.9** expands the original arcade project into **two different game modes while preserving the same visual identity**.
+**Jogo de Pular V3.1** expands the original arcade project into **two different game modes while preserving the same visual identity**.
 
 The player can choose between the endless rhythm of the original-style mode and a vertical platforming challenge focused on climbing, checkpoints and aerial hazards.
 
@@ -266,6 +268,60 @@ A vertical platforming mode built around upward progression.
 
 ---
 
+## 🎃 Halloween Pumpkin CSS — V3 | Abóbora: O Reino das Sombras
+
+<div align="center">
+
+<img src="./halloween-pumpkin-css-v3-current.png" alt="Halloween Pumpkin CSS gameplay screenshot" width="100%">
+
+<br><br>
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Halloween-pumpkin-CSS)
+[![Deploy](https://img.shields.io/badge/Deploy-F59E0B?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/halloween-pumpkin-CSS/)
+
+</div>
+
+Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolved into **Abóbora: O Reino das Sombras (Pumpkin: The Kingdom of Shadows)**, a Vigu Studio browser-based action-platformer. Explore an atmospheric forest, navigate platforms, collect glowing items and face threats using attacks and flame abilities.
+
+**Highlights**
+- Halloween-inspired fantasy world with a pumpkin protagonist
+- Side-scrolling platforming and combat
+- Flame ability with a dedicated resource meter
+- Collectibles and stage-based progression
+- Layered forest scenery and atmospheric lighting
+- Health, resource and collectible indicators in the HUD
+- Keyboard controls for movement, jumping, attacks and interaction
+- Playable directly in the browser
+
+---
+
+## 🚘 Grand Theft Alliance — Chapter I: The Price of Loyalty
+
+<div align="center">
+
+<img src="./grand-theft-alliance-current.png" alt="Grand Theft Alliance gameplay screenshot" width="100%">
+
+<br><br>
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Grand-Theft-Alliance)
+[![Deploy](https://img.shields.io/badge/Deploy-687C42?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Grand-Theft-Alliance/)
+
+</div>
+
+**Grand Theft Alliance — Chapter I: The Price of Loyalty** is a Vigu Studio browser-based open-world action-adventure set in the fictional city of **Blackwater Bay**. Its urban pixel-art presentation combines street exploration, mission objectives, character switching and vehicle interactions. The game brings a crime-drama setting to a web-native experience built with HTML, CSS and JavaScript.
+
+**Highlights**
+- Top-down, three-quarter-view pixel-art city environments
+- Mission-based progression and objective markers
+- Playable character switching with the T key
+- Vehicle entry and interaction systems
+- Pedestrians, traffic and urban streets
+- Minimap, inventory and map interface
+- Health, energy, money and wanted-level indicators
+- Real-time browser gameplay
+
+---
+
 ## 🧩 About This Repository
 
 This repository is a **visual collection and access hub** for my browser games.
@@ -295,5 +351,45 @@ This README centralizes:
 | **Web Audio API** | Lightweight browser sound effects in selected games |
 | **localStorage** | Scores, progress and preferences |
 | **GitHub Pages** | Static browser deployment |
+
+</div>
+
+---
+
+## 📁 Repository Structure
+
+If you keep the screenshots directly in the repository root, the structure can remain simple:
+
+```text
+Games-made-with-html-css-and-javascript/
+├── README.md
+├── browser-game-collection-banner.png
+├── tic-tac-toe-v2-current.png
+├── snakegame-v2.4-current.png
+├── memory-game-2026-current.png
+├── vigu-sinuca-arena-v11-current.png
+├── caca-palavras-brasil-v4-current.png
+├── knights-of-the-renaissance-v5.3-current.png
+├── black-cat-flap-v3-current-20261009.png
+├── jumping-game-v3.1-current.png
+├── halloween-pumpkin-css-v3-current.png
+└── grand-theft-alliance-current.png
+```
+
+---
+
+<div align="center">
+
+## 👨‍💻 Gustavo Vitor
+
+**Browser Games • Front-End Development • Vanilla JavaScript**
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GitHub-GustavoVitorS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS)
+
+<br>
+
+**Code • Play • Improve • Repeat**
 
 </div>
