@@ -201,6 +201,7 @@ A browser-based action-platformer with dark-fantasy environments, combat, platfo
 <br><br>
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/blackcat-flap-game)
+[![Deploy](https://img.shields.io/badge/Deploy-F59E0B?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/blackcat-flap-game/)
 
 </div>
 
