@@ -5,7 +5,7 @@
 <br>
 <br>
 
-# 🎮 Games Made with HTML, CSS and JavaScript
+# 🎮 Games Made with HTML, CSS and JavaScript 🎮
 
 ### A central hub for my browser game projects
 
