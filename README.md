@@ -23,7 +23,7 @@ Each project has its own repository, visual identity and playable deployment. Th
 
 <br>
 
-**10 projects • Static deploys • Play directly in the browser**
+**10 projects • Static deploys • Play directly in the browser •**
 
 </div>
 
