@@ -205,7 +205,7 @@ A browser-based action-platformer with dark-fantasy environments, combat, platfo
 
 </div>
 
-An arcade game inspired by the flap-and-dodge formula, rebuilt around an original Black Cat and a persistent giant-cat chaser.
+An arcade game inspired by the flap-and-dodge formula, rebuilt around an original Black Cat and a persistent giant-cat chaser...
 
 **Highlights**
 - Black Cat protagonist
