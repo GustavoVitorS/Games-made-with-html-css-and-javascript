@@ -5,7 +5,7 @@
 <br>
 <br>
 
-# 🎮 Games Made with HTML, CSS and JavaScript 🎮
+# 🎮 Games Made with HTML, CSS and JavaScript
 
 ### A central hub for my browser game projects
 
@@ -23,7 +23,7 @@ Each project has its own repository, visual identity and playable deployment. Th
 
 <br>
 
-**10 projects • Static deploys • Play directly in the browser •**
+**11 projects • Static deploys • Play directly in the browser**
 
 </div>
 
@@ -39,10 +39,11 @@ Each project has its own repository, visual identity and playable deployment. Th
 | 🎱 **VIGU Sinuca Arena** | **V11** | [Open Repository](https://github.com/GustavoVitorS/vigu-sinuca-arena) | [Open Deploy](https://gustavovitors.github.io/vigu-sinuca-arena/) |
 | 🔎 **Caça-Palavras Brasil** | **V4** | [Open Repository](https://github.com/GustavoVitorS/Word-search-game) | [Open Deploy](https://gustavovitors.github.io/Word-search-game/) |
 | ⚔️ **Knights of the Renaissance — Serpent Whip** | **V5.3** | [Open Repository](https://github.com/GustavoVitorS/Knights-of-the-Renaissance-V1.2) | [Open Deploy](https://gustavovitors.github.io/Knights-of-the-Renaissance-V1.2/) |
-| 🐈 **Black Cat Flap** | **V3** | [Open Repository](https://github.com/GustavoVitorS/blackcat-flap-game) | [Open Deploy](https://gustavovitors.github.io/blackcat-flap-game/) |
+| 🐈 **Black Cat Flap** | **V3** | [Open Repository](https://github.com/GustavoVitorS/blackcat-flap-game) | — |
 | 🟪 **Jogo de Pular / Jumping Game** | **V3.1** | [Open Repository](https://github.com/GustavoVitorS/Jumping-game) | [Open Deploy](https://gustavovitors.github.io/Jumping-game/) |
 | 🎃 **Halloween Pumpkin CSS** | **V3** | [Open Repository](https://github.com/GustavoVitorS/Halloween-pumpkin-CSS) | [Open Deploy](https://gustavovitors.github.io/halloween-pumpkin-CSS/) |
 | 🚘 **Grand Theft Alliance** | **Chapter I** | [Open Repository](https://github.com/GustavoVitorS/Grand-Theft-Alliance) | [Open Deploy](https://gustavovitors.github.io/Grand-Theft-Alliance/) |
+| 🎄 **Christmas Havoc — The Cursed Christmas** | **V0.8.2** | [Open Repository](https://github.com/GustavoVitorS/Christmas-Havoc) | [Open Deploy](https://gustavovitors.github.io/Christmas-Havoc/) |
 
 ---
 
@@ -201,11 +202,10 @@ A browser-based action-platformer with dark-fantasy environments, combat, platfo
 <br><br>
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/blackcat-flap-game)
-[![Deploy](https://img.shields.io/badge/Deploy-F59E0B?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/blackcat-flap-game/)
 
 </div>
 
-An arcade game inspired by the flap-and-dodge formula, rebuilt around an original Black Cat and a persistent giant-cat chaser...
+An arcade game inspired by the flap-and-dodge formula, rebuilt around an original Black Cat and a persistent giant-cat chaser.
 
 **Highlights**
 - Black Cat protagonist
@@ -269,7 +269,7 @@ A vertical platforming mode built around upward progression.
 
 ---
 
-## 🎃 Halloween Pumpkin CSS — V3 | Pumpkin: The Realm of Shadows
+## 🎃 Halloween Pumpkin CSS — V3 | Abóbora: O Reino das Sombras
 
 <div align="center">
 
@@ -282,7 +282,7 @@ A vertical platforming mode built around upward progression.
 
 </div>
 
-Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolved into *Pumpkin: The Realm of Shadows**, a Vigu Studio browser-based action-platformer. Explore an atmospheric forest, navigate platforms, collect glowing items and face threats using attacks and flame abilities.
+Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolved into **Abóbora: O Reino das Sombras (Pumpkin: The Kingdom of Shadows)**, a Vigu Studio browser-based action-platformer. Explore an atmospheric forest, navigate platforms, collect glowing items and face threats using attacks and flame abilities.
 
 **Highlights**
 - Halloween-inspired fantasy world with a pumpkin protagonist
@@ -320,6 +320,32 @@ Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolve
 - Minimap, inventory and map interface
 - Health, energy, money and wanted-level indicators
 - Real-time browser gameplay
+
+---
+
+## 🎄 Christmas Havoc — The Cursed Christmas | V0.8.2
+
+<div align="center">
+
+<img src="./christmas-havoc-current.webp" alt="Christmas Havoc V0.8 main menu screenshot" width="100%">
+
+<br><br>
+
+[![Repository](https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GustavoVitorS/Christmas-Havoc)
+[![Deploy](https://img.shields.io/badge/Deploy-B91C3C?style=for-the-badge&logo=githubpages&logoColor=white)](https://gustavovitors.github.io/Christmas-Havoc/)
+
+</div>
+
+**Christmas Havoc — The Cursed Christmas** is a dark Christmas-themed browser arcade game by Vigu Studio. Play as Brum on a snowy Christmas night, intercept incoming presents and battle a cursed Santa in his flying sleigh. Survive five acts, collect power-ups and defeat the boss 25 times before the 25th Christmas delivery.
+
+**Highlights**
+- First-person arcade action with a dark Christmas atmosphere
+- HD pixel-art environments and characters
+- Gift interception, dodging and shooting mechanics
+- Escalating boss encounters across 25 returns
+- Multiple launchers and temporary power-ups
+- Desktop and mobile gameplay
+- Playable directly in the browser
 
 ---
 
@@ -374,7 +400,8 @@ Games-made-with-html-css-and-javascript/
 ├── black-cat-flap-v3-current-20261009.png
 ├── jumping-game-v3.1-current.png
 ├── halloween-pumpkin-css-v3-current.png
-└── grand-theft-alliance-current.png
+├── grand-theft-alliance-current.png
+└── christmas-havoc-current.webp
 ```
 
 ---
