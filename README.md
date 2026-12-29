@@ -310,7 +310,7 @@ Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolve
 
 </div>
 
-**Grand Theft Alliance — Chapter I: The Price of Loyalty** is a Vigu Studio browser-based open-world action-adventure set in the fictional city of **Blackwater Bay**. Its urban pixel-art presentation combines street exploration, mission objectives, character switching and vehicle interactions. The game brings a crime-drama setting to a web-native experience built with HTML, CSS and JavaScript.
+**Harbor-Vow — Chapter I: The Price of Loyalty** is a Vigu Studio browser-based open-world action-adventure set in the fictional city of **Blackwater Bay**. Its urban pixel-art presentation combines street exploration, mission objectives, character switching and vehicle interactions. The game brings a crime-drama setting to a web-native experience built with HTML, CSS and JavaScript.
 
 **Highlights**
 - Top-down, three-quarter-view pixel-art city environments
