@@ -42,7 +42,7 @@ Each project has its own repository, visual identity and playable deployment. Th
 | 🐈 **Black Cat Flap** | **V3** | [Open Repository](https://github.com/GustavoVitorS/blackcat-flap-game) | [Open Deploy](https://gustavovitors.github.io/blackcat-flap-game/) |
 | 🟪 **Jogo de Pular / Jumping Game** | **V3.1** | [Open Repository](https://github.com/GustavoVitorS/Jumping-game) | [Open Deploy](https://gustavovitors.github.io/Jumping-game/) |
 | 🎃 **Halloween Pumpkin CSS** | **V3** | [Open Repository](https://github.com/GustavoVitorS/Halloween-pumpkin-CSS) | [Open Deploy](https://gustavovitors.github.io/halloween-pumpkin-CSS/) |
-| 🚘 **Grand Theft Alliance** | **Chapter I** | [Open Repository](https://github.com/GustavoVitorS/Grand-Theft-Alliance) | [Open Deploy](https://gustavovitors.github.io/Grand-Theft-Alliance/) |
+| 🚘 **Harbor Vow** | **Chapter I** | [Open Repository](https://github.com/GustavoVitorS/Harbor-Vow) | [Open Deploy](https://gustavovitors.github.io/Harbor-Vow/) |
 | 🎄 **Christmas Havoc — The Cursed Christmas** | **V0.8.2** | [Open Repository](https://github.com/GustavoVitorS/Christmas-Havoc) | [Open Deploy](https://gustavovitors.github.io/Christmas-Havoc/) |
 
 ---
