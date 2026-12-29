@@ -297,11 +297,11 @@ Originally a Halloween-themed CSS illustration, Halloween Pumpkin CSS has evolve
 
 ---
 
-## 🚘 Grand Theft Alliance — Chapter I: The Price of Loyalty
+## 🚘 Harbor-Vow — Chapter I: The Price of Loyalty
 
 <div align="center">
 
-<img src="./grand-theft-alliance-current.png" alt="Grand Theft Alliance gameplay screenshot" width="100%">
+<img src="./Harbor-Vow-current.png" alt="Harbor-Vow-current gameplay screenshot" width="100%">
 
 <br><br>
 
